@@ -1,0 +1,9 @@
+region_data=[("baku", 400), ("ganca", 300), ("shamxi", 250)]
+total={}
+for region, amount in region_data:
+  if region in total:
+    total[region]+=amount
+  else:
+    total[region]=amount
+    
+print(total) 
